@@ -70,5 +70,5 @@ see `ios/README.md`.
 ## Infrastructure notes
 - **DNS**: Cloudflare (proxied, orange cloud) with a Worker that proxies `jim-greco.com/*` and `www.jim-greco.com/*` → `main.d1k79dwq6c1dnq.amplifyapp.com`. This bypasses CloudFront alias validation which doesn't work with Cloudflare CNAME flattening.
 - **Auth callback URL**: `https://jim-greco.com/api/auth/callback/google` must be in Google Cloud Console → OAuth 2.0 Client authorized redirect URIs.
-- **DynamoDB IAM**: Amplify service role needs `dynamodb:GetItem`, `PutItem`, `UpdateItem`, `Scan` on the BlogPosts table.
+- **DynamoDB IAM**: Amplify service role needs `dynamodb:GetItem`, `PutItem`, `UpdateItem`, `DeleteItem`, `Scan` on the BlogPosts table.
 - **`type` is a DynamoDB reserved word** — always aliased via `ExpressionAttributeNames` in queries.
