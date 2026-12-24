@@ -31,7 +31,8 @@ Quick Post follows the shared app standard (`jimgreco/consolidated-deploy`
 shared host. Amplify deploys it from `main` through `amplify.yml`. So this repo
 uses the standard's iOS-only `release.yml`, with no server job:
 
-- Pull requests run `verify` (web lint/tests/build and the iOS unit tests).
+- Pull requests run `verify` (web lint/tests/build and the iOS unit tests; the
+  iOS tests are skipped when no changed file can affect the app).
 - A push to `main` runs `verify`, then `testflight.yml` uploads a build through
   `jimgreco/release-tools/ios`, pinned like every other app.
 
