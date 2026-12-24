@@ -14,7 +14,8 @@ out/
 .DS_Store
 *.pem
 npm-debug.log*
-.claude/
+.claude/*
+!.claude/skills/
 tsconfig.tsbuildinfo
 
 # Generated server runtime configuration
