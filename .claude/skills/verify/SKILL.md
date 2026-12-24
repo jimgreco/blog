@@ -5,7 +5,7 @@ description: How to check a change to the blog (jim-greco.com) end to end. Use a
 
 # Verify the blog (jim-greco.com)
 
-Next.js 14 App Router on Amplify with DynamoDB, plus the Quick Post iPhone app in `ios/`. The public site is read by strangers; the admin is for one person.
+Next.js 15 App Router on Amplify with DynamoDB, plus the Quick Post iPhone app in `ios/`. The public site is read by strangers; the admin is for one person.
 
 ## 1. Fast checks
 

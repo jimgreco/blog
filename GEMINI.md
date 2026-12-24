@@ -4,13 +4,13 @@
 The blog remains on **AWS Amplify** as its resource usage is extremely low and cost is negligible ($0.01/mo).
 
 ### Stack
-- **Next.js 14** (App Router)
+- **Next.js 15** (App Router)
 - **DynamoDB** (AWS managed)
 - **AWS Amplify Hosting** (Server-side rendering)
 
 ### CI/CD
 Pushes to the `main` branch automatically trigger an Amplify build.
-- **Build Spec**: `amplify.yml` (Node 20).
+- **Build Spec**: `amplify.yml` (Node 22, from `.nvmrc`).
 
 ## Infrastructure Notes
 - **DNS**: Cloudflare (proxied) → Amplify CNAME.
