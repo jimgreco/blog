@@ -173,17 +173,6 @@ export async function updateBlueskyPost(uri: string, _cid: string, text: string,
   }
 }
 
-export async function deleteBlueskyPost(uri: string) {
-  try {
-    const _agent = await getAgent()
-    await _agent.deletePost(uri)
-    return true
-  } catch {
-    console.error("Failed to delete Bluesky post:")
-    return false
-  }
-}
-
 export interface BlueskyStats {
   likeCount: number
   replyCount: number
