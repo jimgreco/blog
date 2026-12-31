@@ -33,7 +33,8 @@ uses the standard's iOS-only `release.yml`, with no server job:
 
 - Pull requests run `verify` (web lint/tests/build and the iOS unit tests; the
   iOS tests are skipped when no changed file can affect the app).
-- A push to `main` runs `verify`, then `testflight.yml` uploads a build through
+- A push to `main` runs `verify` without the iOS tests (they ran in the pull
+  request), then `testflight.yml` uploads a build through
   `jimgreco/release-tools/ios`, pinned like every other app.
 
 ## Turning it on (owner steps, once)
