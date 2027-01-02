@@ -64,7 +64,7 @@ Pushes to `main` auto-deploy the web app via Amplify. No manual deploy step need
 GitHub Actions follow the shared app standard (`jimgreco/consolidated-deploy`
 `docs/APP_STANDARD.md`) in its iOS-only form: `release.yml` (template without the
 server job), `verify.yml` (web checks; iOS tests on pull requests only), `codeql.yml`, `claude-review.yml`,
-`testflight.yml` and `verify-testflight.yml`. A push to `main` uploads Quick Post to TestFlight;
+`testflight.yml`, `verify-testflight.yml` and `release-retry.yml`. A push to `main` uploads Quick Post to TestFlight;
 see `ios/README.md`.
 
 ## Infrastructure notes
